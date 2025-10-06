@@ -1,0 +1,450 @@
+0, 51, CPU Burst
+51, 1, switch to kernel mode
+52, 10, context saved
+62, 1, find vector 14 in memory position 0x001C
+63, 1, load address 0X0165 into the PC
+64, 40, SYSCALL: run the ISR (device driver)
+104, 40, transfer data from device to memory
+144, 376, check for errors
+520, 39, CPU Burst
+559, 1, switch to kernel mode
+560, 10, context saved
+570, 1, find vector 14 in memory position 0x001C
+571, 1, load address 0X0165 into the PC
+572, 40, ENDIO: run the ISR (device driver)
+612, 416, check device status
+1028, 72, CPU Burst
+1100, 1, switch to kernel mode
+1101, 10, context saved
+1111, 1, find vector 19 in memory position 0x0026
+1112, 1, load address 0X0765 into the PC
+1113, 40, SYSCALL: run the ISR (device driver)
+1153, 40, transfer data from device to memory
+1193, 572, check for errors
+1765, 28, CPU Burst
+1793, 1, switch to kernel mode
+1794, 10, context saved
+1804, 1, find vector 19 in memory position 0x0026
+1805, 1, load address 0X0765 into the PC
+1806, 40, ENDIO: run the ISR (device driver)
+1846, 612, check device status
+2458, 32, CPU Burst
+2490, 1, switch to kernel mode
+2491, 10, context saved
+2501, 1, find vector 7 in memory position 0x000E
+2502, 1, load address 0X00BD into the PC
+2503, 40, SYSCALL: run the ISR (device driver)
+2543, 40, transfer data from device to memory
+2583, 72, check for errors
+2655, 25, CPU Burst
+2680, 1, switch to kernel mode
+2681, 10, context saved
+2691, 1, find vector 7 in memory position 0x000E
+2692, 1, load address 0X00BD into the PC
+2693, 40, ENDIO: run the ISR (device driver)
+2733, 112, check device status
+2845, 11, CPU Burst
+2856, 1, switch to kernel mode
+2857, 10, context saved
+2867, 1, find vector 16 in memory position 0x0020
+2868, 1, load address 0X02DF into the PC
+2869, 40, SYSCALL: run the ISR (device driver)
+2909, 40, transfer data from device to memory
+2949, 876, check for errors
+3825, 54, CPU Burst
+3879, 1, switch to kernel mode
+3880, 10, context saved
+3890, 1, find vector 16 in memory position 0x0020
+3891, 1, load address 0X02DF into the PC
+3892, 40, ENDIO: run the ISR (device driver)
+3932, 916, check device status
+4848, 96, CPU Burst
+4944, 1, switch to kernel mode
+4945, 10, context saved
+4955, 1, find vector 8 in memory position 0x0010
+4956, 1, load address 0X06EF into the PC
+4957, 40, SYSCALL: run the ISR (device driver)
+4997, 40, transfer data from device to memory
+5037, 920, check for errors
+5957, 54, CPU Burst
+6011, 1, switch to kernel mode
+6012, 10, context saved
+6022, 1, find vector 8 in memory position 0x0010
+6023, 1, load address 0X06EF into the PC
+6024, 40, ENDIO: run the ISR (device driver)
+6064, 960, check device status
+7024, 77, CPU Burst
+7101, 1, switch to kernel mode
+7102, 10, context saved
+7112, 1, find vector 11 in memory position 0x0016
+7113, 1, load address 0X01F8 into the PC
+7114, 40, SYSCALL: run the ISR (device driver)
+7154, 40, transfer data from device to memory
+7194, 443, check for errors
+7637, 33, CPU Burst
+7670, 1, switch to kernel mode
+7671, 10, context saved
+7681, 1, find vector 11 in memory position 0x0016
+7682, 1, load address 0X01F8 into the PC
+7683, 40, ENDIO: run the ISR (device driver)
+7723, 483, check device status
+8206, 60, CPU Burst
+8266, 1, switch to kernel mode
+8267, 10, context saved
+8277, 1, find vector 16 in memory position 0x0020
+8278, 1, load address 0X02DF into the PC
+8279, 40, SYSCALL: run the ISR (device driver)
+8319, 40, transfer data from device to memory
+8359, 876, check for errors
+9235, 21, CPU Burst
+9256, 1, switch to kernel mode
+9257, 10, context saved
+9267, 1, find vector 16 in memory position 0x0020
+9268, 1, load address 0X02DF into the PC
+9269, 40, ENDIO: run the ISR (device driver)
+9309, 916, check device status
+10225, 19, CPU Burst
+10244, 1, switch to kernel mode
+10245, 10, context saved
+10255, 1, find vector 2 in memory position 0x0004
+10256, 1, load address 0X0695 into the PC
+10257, 40, SYSCALL: run the ISR (device driver)
+10297, 40, transfer data from device to memory
+10337, 70, check for errors
+10407, 26, CPU Burst
+10433, 1, switch to kernel mode
+10434, 10, context saved
+10444, 1, find vector 2 in memory position 0x0004
+10445, 1, load address 0X0695 into the PC
+10446, 40, ENDIO: run the ISR (device driver)
+10486, 110, check device status
+10596, 38, CPU Burst
+10634, 1, switch to kernel mode
+10635, 10, context saved
+10645, 1, find vector 16 in memory position 0x0020
+10646, 1, load address 0X02DF into the PC
+10647, 40, SYSCALL: run the ISR (device driver)
+10687, 40, transfer data from device to memory
+10727, 876, check for errors
+11603, 28, CPU Burst
+11631, 1, switch to kernel mode
+11632, 10, context saved
+11642, 1, find vector 16 in memory position 0x0020
+11643, 1, load address 0X02DF into the PC
+11644, 40, ENDIO: run the ISR (device driver)
+11684, 916, check device status
+12600, 65, CPU Burst
+12665, 1, switch to kernel mode
+12666, 10, context saved
+12676, 1, find vector 16 in memory position 0x0020
+12677, 1, load address 0X02DF into the PC
+12678, 40, SYSCALL: run the ISR (device driver)
+12718, 40, transfer data from device to memory
+12758, 876, check for errors
+13634, 88, CPU Burst
+13722, 1, switch to kernel mode
+13723, 10, context saved
+13733, 1, find vector 16 in memory position 0x0020
+13734, 1, load address 0X02DF into the PC
+13735, 40, ENDIO: run the ISR (device driver)
+13775, 916, check device status
+14691, 100, CPU Burst
+14791, 1, switch to kernel mode
+14792, 10, context saved
+14802, 1, find vector 17 in memory position 0x0022
+14803, 1, load address 0X05B3 into the PC
+14804, 40, SYSCALL: run the ISR (device driver)
+14844, 40, transfer data from device to memory
+14884, 155, check for errors
+15039, 28, CPU Burst
+15067, 1, switch to kernel mode
+15068, 10, context saved
+15078, 1, find vector 17 in memory position 0x0022
+15079, 1, load address 0X05B3 into the PC
+15080, 40, ENDIO: run the ISR (device driver)
+15120, 195, check device status
+15315, 25, CPU Burst
+15340, 1, switch to kernel mode
+15341, 10, context saved
+15351, 1, find vector 1 in memory position 0x0002
+15352, 1, load address 0X029C into the PC
+15353, 40, SYSCALL: run the ISR (device driver)
+15393, 40, transfer data from device to memory
+15433, 20, check for errors
+15453, 21, CPU Burst
+15474, 1, switch to kernel mode
+15475, 10, context saved
+15485, 1, find vector 1 in memory position 0x0002
+15486, 1, load address 0X029C into the PC
+15487, 40, ENDIO: run the ISR (device driver)
+15527, 60, check device status
+15587, 25, CPU Burst
+15612, 1, switch to kernel mode
+15613, 10, context saved
+15623, 1, find vector 19 in memory position 0x0026
+15624, 1, load address 0X0765 into the PC
+15625, 40, SYSCALL: run the ISR (device driver)
+15665, 40, transfer data from device to memory
+15705, 572, check for errors
+16277, 34, CPU Burst
+16311, 1, switch to kernel mode
+16312, 10, context saved
+16322, 1, find vector 19 in memory position 0x0026
+16323, 1, load address 0X0765 into the PC
+16324, 40, ENDIO: run the ISR (device driver)
+16364, 612, check device status
+16976, 34, CPU Burst
+17010, 1, switch to kernel mode
+17011, 10, context saved
+17021, 1, find vector 8 in memory position 0x0010
+17022, 1, load address 0X06EF into the PC
+17023, 40, SYSCALL: run the ISR (device driver)
+17063, 40, transfer data from device to memory
+17103, 920, check for errors
+18023, 59, CPU Burst
+18082, 1, switch to kernel mode
+18083, 10, context saved
+18093, 1, find vector 8 in memory position 0x0010
+18094, 1, load address 0X06EF into the PC
+18095, 40, ENDIO: run the ISR (device driver)
+18135, 960, check device status
+19095, 44, CPU Burst
+19139, 1, switch to kernel mode
+19140, 10, context saved
+19150, 1, find vector 15 in memory position 0x001E
+19151, 1, load address 0X0584 into the PC
+19152, 40, SYSCALL: run the ISR (device driver)
+19192, 40, transfer data from device to memory
+19232, 51, CPU Burst
+19283, 1, switch to kernel mode
+19284, 10, context saved
+19294, 1, find vector 15 in memory position 0x001E
+19295, 1, load address 0X0584 into the PC
+19296, 40, ENDIO: run the ISR (device driver)
+19336, 28, check device status
+19364, 87, CPU Burst
+19451, 1, switch to kernel mode
+19452, 10, context saved
+19462, 1, find vector 11 in memory position 0x0016
+19463, 1, load address 0X01F8 into the PC
+19464, 40, SYSCALL: run the ISR (device driver)
+19504, 40, transfer data from device to memory
+19544, 443, check for errors
+19987, 65, CPU Burst
+20052, 1, switch to kernel mode
+20053, 10, context saved
+20063, 1, find vector 11 in memory position 0x0016
+20064, 1, load address 0X01F8 into the PC
+20065, 40, ENDIO: run the ISR (device driver)
+20105, 483, check device status
+20588, 48, CPU Burst
+20636, 1, switch to kernel mode
+20637, 10, context saved
+20647, 1, find vector 16 in memory position 0x0020
+20648, 1, load address 0X02DF into the PC
+20649, 40, SYSCALL: run the ISR (device driver)
+20689, 40, transfer data from device to memory
+20729, 876, check for errors
+21605, 51, CPU Burst
+21656, 1, switch to kernel mode
+21657, 10, context saved
+21667, 1, find vector 16 in memory position 0x0020
+21668, 1, load address 0X02DF into the PC
+21669, 40, ENDIO: run the ISR (device driver)
+21709, 916, check device status
+22625, 37, CPU Burst
+22662, 1, switch to kernel mode
+22663, 10, context saved
+22673, 1, find vector 1 in memory position 0x0002
+22674, 1, load address 0X029C into the PC
+22675, 40, SYSCALL: run the ISR (device driver)
+22715, 40, transfer data from device to memory
+22755, 20, check for errors
+22775, 18, CPU Burst
+22793, 1, switch to kernel mode
+22794, 10, context saved
+22804, 1, find vector 1 in memory position 0x0002
+22805, 1, load address 0X029C into the PC
+22806, 40, ENDIO: run the ISR (device driver)
+22846, 60, check device status
+22906, 11, CPU Burst
+22917, 1, switch to kernel mode
+22918, 10, context saved
+22928, 1, find vector 2 in memory position 0x0004
+22929, 1, load address 0X0695 into the PC
+22930, 40, SYSCALL: run the ISR (device driver)
+22970, 40, transfer data from device to memory
+23010, 70, check for errors
+23080, 46, CPU Burst
+23126, 1, switch to kernel mode
+23127, 10, context saved
+23137, 1, find vector 2 in memory position 0x0004
+23138, 1, load address 0X0695 into the PC
+23139, 40, ENDIO: run the ISR (device driver)
+23179, 110, check device status
+23289, 33, CPU Burst
+23322, 1, switch to kernel mode
+23323, 10, context saved
+23333, 1, find vector 12 in memory position 0x0018
+23334, 1, load address 0X03B9 into the PC
+23335, 40, SYSCALL: run the ISR (device driver)
+23375, 40, transfer data from device to memory
+23415, 65, check for errors
+23480, 75, CPU Burst
+23555, 1, switch to kernel mode
+23556, 10, context saved
+23566, 1, find vector 12 in memory position 0x0018
+23567, 1, load address 0X03B9 into the PC
+23568, 40, ENDIO: run the ISR (device driver)
+23608, 105, check device status
+23713, 88, CPU Burst
+23801, 1, switch to kernel mode
+23802, 10, context saved
+23812, 1, find vector 18 in memory position 0x0024
+23813, 1, load address 0X060A into the PC
+23814, 40, SYSCALL: run the ISR (device driver)
+23854, 40, transfer data from device to memory
+23894, 43, check for errors
+23937, 29, CPU Burst
+23966, 1, switch to kernel mode
+23967, 10, context saved
+23977, 1, find vector 18 in memory position 0x0024
+23978, 1, load address 0X060A into the PC
+23979, 40, ENDIO: run the ISR (device driver)
+24019, 83, check device status
+24102, 28, CPU Burst
+24130, 1, switch to kernel mode
+24131, 10, context saved
+24141, 1, find vector 1 in memory position 0x0002
+24142, 1, load address 0X029C into the PC
+24143, 40, SYSCALL: run the ISR (device driver)
+24183, 40, transfer data from device to memory
+24223, 20, check for errors
+24243, 69, CPU Burst
+24312, 1, switch to kernel mode
+24313, 10, context saved
+24323, 1, find vector 1 in memory position 0x0002
+24324, 1, load address 0X029C into the PC
+24325, 40, ENDIO: run the ISR (device driver)
+24365, 60, check device status
+24425, 48, CPU Burst
+24473, 1, switch to kernel mode
+24474, 10, context saved
+24484, 1, find vector 4 in memory position 0x0008
+24485, 1, load address 0X0292 into the PC
+24486, 40, SYSCALL: run the ISR (device driver)
+24526, 40, transfer data from device to memory
+24566, 170, check for errors
+24736, 36, CPU Burst
+24772, 1, switch to kernel mode
+24773, 10, context saved
+24783, 1, find vector 4 in memory position 0x0008
+24784, 1, load address 0X0292 into the PC
+24785, 40, ENDIO: run the ISR (device driver)
+24825, 210, check device status
+25035, 99, CPU Burst
+25134, 1, switch to kernel mode
+25135, 10, context saved
+25145, 1, find vector 18 in memory position 0x0024
+25146, 1, load address 0X060A into the PC
+25147, 40, SYSCALL: run the ISR (device driver)
+25187, 40, transfer data from device to memory
+25227, 43, check for errors
+25270, 56, CPU Burst
+25326, 1, switch to kernel mode
+25327, 10, context saved
+25337, 1, find vector 18 in memory position 0x0024
+25338, 1, load address 0X060A into the PC
+25339, 40, ENDIO: run the ISR (device driver)
+25379, 83, check device status
+25462, 61, CPU Burst
+25523, 1, switch to kernel mode
+25524, 10, context saved
+25534, 1, find vector 16 in memory position 0x0020
+25535, 1, load address 0X02DF into the PC
+25536, 40, SYSCALL: run the ISR (device driver)
+25576, 40, transfer data from device to memory
+25616, 876, check for errors
+26492, 35, CPU Burst
+26527, 1, switch to kernel mode
+26528, 10, context saved
+26538, 1, find vector 16 in memory position 0x0020
+26539, 1, load address 0X02DF into the PC
+26540, 40, ENDIO: run the ISR (device driver)
+26580, 916, check device status
+27496, 54, CPU Burst
+27550, 1, switch to kernel mode
+27551, 10, context saved
+27561, 1, find vector 10 in memory position 0x0014
+27562, 1, load address 0X07B0 into the PC
+27563, 40, SYSCALL: run the ISR (device driver)
+27603, 40, transfer data from device to memory
+27643, 484, check for errors
+28127, 83, CPU Burst
+28210, 1, switch to kernel mode
+28211, 10, context saved
+28221, 1, find vector 10 in memory position 0x0014
+28222, 1, load address 0X07B0 into the PC
+28223, 40, ENDIO: run the ISR (device driver)
+28263, 524, check device status
+28787, 51, CPU Burst
+28838, 1, switch to kernel mode
+28839, 10, context saved
+28849, 1, find vector 11 in memory position 0x0016
+28850, 1, load address 0X01F8 into the PC
+28851, 40, SYSCALL: run the ISR (device driver)
+28891, 40, transfer data from device to memory
+28931, 443, check for errors
+29374, 85, CPU Burst
+29459, 1, switch to kernel mode
+29460, 10, context saved
+29470, 1, find vector 11 in memory position 0x0016
+29471, 1, load address 0X01F8 into the PC
+29472, 40, ENDIO: run the ISR (device driver)
+29512, 483, check device status
+29995, 48, CPU Burst
+30043, 1, switch to kernel mode
+30044, 10, context saved
+30054, 1, find vector 6 in memory position 0x000C
+30055, 1, load address 0X0639 into the PC
+30056, 40, SYSCALL: run the ISR (device driver)
+30096, 40, transfer data from device to memory
+30136, 185, check for errors
+30321, 58, CPU Burst
+30379, 1, switch to kernel mode
+30380, 10, context saved
+30390, 1, find vector 6 in memory position 0x000C
+30391, 1, load address 0X0639 into the PC
+30392, 40, ENDIO: run the ISR (device driver)
+30432, 225, check device status
+30657, 21, CPU Burst
+30678, 1, switch to kernel mode
+30679, 10, context saved
+30689, 1, find vector 5 in memory position 0x000A
+30690, 1, load address 0X048B into the PC
+30691, 40, SYSCALL: run the ISR (device driver)
+30731, 40, transfer data from device to memory
+30771, 131, check for errors
+30902, 62, CPU Burst
+30964, 1, switch to kernel mode
+30965, 10, context saved
+30975, 1, find vector 5 in memory position 0x000A
+30976, 1, load address 0X048B into the PC
+30977, 40, ENDIO: run the ISR (device driver)
+31017, 171, check device status
+31188, 41, CPU Burst
+31229, 1, switch to kernel mode
+31230, 10, context saved
+31240, 1, find vector 4 in memory position 0x0008
+31241, 1, load address 0X0292 into the PC
+31242, 40, SYSCALL: run the ISR (device driver)
+31282, 40, transfer data from device to memory
+31322, 170, check for errors
+31492, 48, CPU Burst
+31540, 1, switch to kernel mode
+31541, 10, context saved
+31551, 1, find vector 4 in memory position 0x0008
+31552, 1, load address 0X0292 into the PC
+31553, 40, ENDIO: run the ISR (device driver)
+31593, 210, check device status
+31803, 63, CPU Burst
